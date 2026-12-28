@@ -1,0 +1,15 @@
+Examplia
+Copyright 2026 The Checkable Law contributors
+
+Every law, edition and publisher here is invented. None of it is law, and no
+publisher ever published it.
+
+The texts are under Creative Commons Attribution 4.0 International
+(CC BY 4.0), in LICENSE-docs.txt: README.md, outline.json, PROVENANCE.md and
+the files in originals/.
+
+The rest is under the Apache License, Version 2.0, in LICENSE: Source.toml,
+Source.lock, Dataset.toml, retrieval.toml, tests/cases.toml, .gitignore,
+.gitattributes and .github/workflows/.
+
+The dataset comes unchanged from the example in checkablelaw/source-template.

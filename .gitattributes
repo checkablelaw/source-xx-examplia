@@ -1,0 +1,4 @@
+**/originals/** -text
+**/PROVENANCE.md -text
+*.toml -text
+Source.lock -text

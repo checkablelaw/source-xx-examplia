@@ -1,0 +1,48 @@
+datasets = ["examplia"]
+
+[package]
+jurisdiction = "xx"
+language = "en"
+register = "EXAMPLIA"
+
+[rights]
+retain = "permitted"
+redistribute = "permitted"
+attribution = "permitted"
+
+[[rights.evidence]]
+statement = "Every text here was invented for this template and is under CC BY 4.0."
+source = "NOTICE"
+checked_on = "2026-12-22"
+
+# How Examplia's invented XML names its parts.
+[reader]
+# 9 stands for digits and a for lowercase letters or none. Nothing else can be stated absent.
+article_looks_like = ["9a"]
+
+[reader.edition]
+format = "examplia_xml"
+root = "act"
+work = "@id"
+edition = "@edition"
+article = { element = "article", in = ["act"], number = ["@number"] }
+paragraph = { element = "para", in = ["article"], number = ["@number"] }
+status = { attribute = "@status", current = ["valid"], not_yet_in_force = ["planned"], repealed = ["gone"] }
+other = [{ element = "title", in = ["act"] }]
+
+# The second reading walks over the tags by itself and shares nothing with the tables above.
+[reader.second]
+article = { element = "article", number = ["@number"] }
+paragraph = { element = "para", number = ["@number"] }
+status = { attribute = "@status", current = ["valid"], not_yet_in_force = ["planned"], repealed = ["gone"] }
+no_law = ["title"]
+
+[reader.list]
+row = { element = "edition", in = ["editions"] }
+work = "@work"
+edition = "@label"
+from = "@in-force"
+until = "@until"
+file = "@file"
+sha512 = "@sha512"
+withdrawn = { at = "@withdrawn", yes = ["yes"], no = ["no"] }
