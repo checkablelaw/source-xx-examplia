@@ -1,9 +1,9 @@
 format = 1
 
 [source-core]
-version = "0.20.0-datasets.4"
-commit = "4787f085acafc84618e554a7461637ab2a02027d"
+version = "0.20.0-article-span.2"
+commit = "0fc2159b4f9d42dae55cd3d3933489531cc180a2"
 
 [source-core.sha256]
-aarch64-unknown-linux-musl = "75b8c52f41f93a1ed44e3ab1f0ceb1767a2658d6daba49a677a032c1ac8ead07"
-x86_64-unknown-linux-musl = "ef8abce5de197c5f5ed3607fe5b43736588223f9c4ee61be63e71d01e075cdb6"
+aarch64-unknown-linux-musl = "1f21140881dc100ba7548861616635d99cfaf57cb1c6773b12c3c9fde6651592"
+x86_64-unknown-linux-musl = "adeab39539717979a65989b97dd14a0665f3a97d0f53a80d925dd757f3750b75"
