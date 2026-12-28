@@ -7,4 +7,4 @@ permissions:
   contents: read
 jobs:
   checkable-law:
-    uses: checkablelaw/actions/.github/workflows/source-check.yml@af2d12c45fadf68479e7c982e65465cf68dc7f1d
+    uses: checkablelaw/actions/.github/workflows/source-check.yml@bb88f96a3a85c5c8cc0f559b3ac22f5442948e7b
