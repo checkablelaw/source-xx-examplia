@@ -12,4 +12,6 @@ The rest is under the Apache License, Version 2.0, in LICENSE: Source.toml,
 Source.lock, Dataset.toml, retrieval.toml, tests/cases.toml, .gitignore,
 .gitattributes and .github/workflows/.
 
-The dataset comes unchanged from the example in checkablelaw/source-template.
+The files in originals/, outline.json, PROVENANCE.md, retrieval.toml and
+tests/cases.toml come unchanged from the example in
+checkablelaw/source-template.
